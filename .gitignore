@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Spark logs
+derby.log
+metastore_db/
+spark-warehouse/
+
+# VS Code
+.vscode/
+
+# Output (optionnel : garde le dossier mais pas les fichiers generes)
+output/*.csv
+
+# OS
+.DS_Store
+Thumbs.db
